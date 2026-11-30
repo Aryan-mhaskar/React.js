@@ -1,12 +1,17 @@
 import React from 'react'
 
 const Cards = ({img,names,bio,likes,posts,views}) => {
+
+  function handle(){
+    alert (`You are following : ${names}`)
+  }
+  
   return (
     <div className="profile-card">
 
     {/* <!-- Cover Section --> */}
     <div className="cover">
-      <button className="follow-btn">Follow +</button>
+      <button onClick={handle} className="follow-btn">Follow +</button>
     </div>
 
     {/* <!-- Profile Image --> */}
