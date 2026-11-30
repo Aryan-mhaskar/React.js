@@ -1,11 +1,9 @@
-import React from 'react'
-
 const Cards = ({img,names,bio,likes,posts,views}) => {
 
   function handle(){
     alert (`You are following : ${names}`)
   }
-  
+
   return (
     <div className="profile-card">
 

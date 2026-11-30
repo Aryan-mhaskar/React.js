@@ -38,7 +38,7 @@ function App() {
     {
       names: "Olivia Martin",
       bio: "Digital creator sharing lifestyle and creative inspiration.",
-      image: "https://i.pravatar.cc/150?img=44",
+      image: "https://plus.unsplash.com/premium_photo-1664299351634-684052395b05?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
       likes: "120K",
       posts: "956",
       views: "890K"
@@ -46,7 +46,7 @@ function App() {
     {
       names: "Liam Anderson",
       bio: "Photographer capturing beautiful moments around the world.",
-      image: "https://i.pravatar.cc/150?img=14",
+      image: "https://images.unsplash.com/photo-1730458000798-0c7ac6f01155?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
       likes: "34.6K",
       posts: "312",
       views: "185K"
@@ -93,11 +93,11 @@ function App() {
         key={index}
           names={e.names}
           bio={e.bio}
-          image={e.image}
+          img={e.image}
           likes={e.likes}
           posts={e.posts}
-          views={e.views} />
-        
+          views={e.views} 
+          />
         )
       })}
     </div>
