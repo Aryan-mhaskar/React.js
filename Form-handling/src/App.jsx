@@ -7,11 +7,12 @@ function App() {
     password: "",
     fruit: ""
   })
+
   function handleSubmit(e) {
     e.preventDefault()
     console.log(form);
-
   }
+
   function handleChange(e) {
     setform(prev => ({
       ...prev,
@@ -24,12 +25,14 @@ function App() {
       <form onSubmit={handleSubmit}>
 
         <input
+        className='bg-amber-50'
           type="text"
           name="name"
           placeholder="Enter name"
           value={form.name}
           onChange={handleChange}
         />
+
         <input
           type="text"
           name="email"
@@ -37,6 +40,7 @@ function App() {
           value={form.email}
           onChange={handleChange}
         />
+
         <input
           type="text"
           name="password"
@@ -44,6 +48,7 @@ function App() {
           value={form.password}
           onChange={handleChange}
         />
+        
         <label htmlFor="fruit-select">Choose a fruit:</label>
         <select
         onChange={handleChange} 
