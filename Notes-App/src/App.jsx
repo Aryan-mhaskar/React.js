@@ -12,7 +12,7 @@ function App() {
   });
 
   // Save notes whenever they change
-  useEffect(() => {
+  useEffect(() => { 
     localStorage.setItem("notes", JSON.stringify(notes));
   }, [notes]);
 
@@ -52,6 +52,7 @@ function App() {
               <p className="text-xs text-gray-400 mt-4">
                 {note.date}
               </p>
+              
             </div>
           ))}
         </div>
