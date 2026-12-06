@@ -14,6 +14,7 @@ const Cards = ({userData}) => {
                 <img
                   src={e.download_url}
                   alt={e.author}
+                  loading="lazy"
                   className="w-full h-48 object-cover rounded-lg"
                 />
 

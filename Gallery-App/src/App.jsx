@@ -7,15 +7,15 @@ import NaviBtns from './components/NaviBtns'
 const App = () => {
   const [userData, setUserData] = useState([])
   const [index, setIndex] = useState(1)
+  const [loading, setLoading] = useState(false)
 
   const getData = async () => {
+    setLoading(true)
     const res = await axios.get(
       `https://picsum.photos/v2/list?page=${index}&limit=8`
     )
     setUserData(res.data)
   }
-
-  
 
   useEffect(() => {
     getData()
@@ -29,12 +29,9 @@ const App = () => {
         Image Gallery
       </h1>
 
-
       <Cards userData={userData} />
 
-      <NaviBtns index={index} setIndex={setIndex}/>
-
-        
+      <NaviBtns index={index} setIndex={setIndex}/>        
 
       
     </div>
