@@ -1,4 +1,3 @@
-import React from 'react'
 import { NavLink, Outlet } from 'react-router-dom'
 
 const About = () => {
@@ -32,7 +31,7 @@ const About = () => {
         Settings
       </NavLink>
 
-      <NavLink
+      <NavLink 
         to="orders"
         className={({ isActive }) =>
           `px-4 py-2 rounded-lg transition ${isActive

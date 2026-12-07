@@ -7,26 +7,32 @@ import NotFound from './Pages/NotFound'
 import Profile from './Pages/Profile'
 import Orders from './Pages/Orders'
 import Settings from './Pages/Settings'
+import OrderDetails from './Pages/OrderDetails'
 
 const App = () => {
   return (
     <div>
       <Navbar />
+
       <Routes>
         <Route path='/' element={<Home />} />
 
         <Route path='/about' element={<About />} >
           <Route path="profile" element={<Profile />} />
           <Route path="settings" element={<Settings />} />
-          <Route path="orders" element={<Orders />} />
+
+          <Route path="orders" element={<Orders />}>
+            <Route path=':id' element={<OrderDetails />} /> 
+          </Route>
         </Route>
 
-        <Route path='/contact' element={<Contact />} />
+            <Route path='/contact' element={<Contact />} />
 
-        <Route path='*' element={<NotFound />} />
-      </Routes>
-    </div>
-  )
+            <Route path='*' element={<NotFound />} />
+          </Routes>
+
+        </div>
+        )
 }
 
-export default App
+        export default App
