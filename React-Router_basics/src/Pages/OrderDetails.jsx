@@ -1,4 +1,4 @@
-import { useParams } from 'react-router-dom'
+import { useNavigate, useParams } from 'react-router-dom'
 import products from '../Components/Products'
 
 const OrderDetails = () => {
@@ -11,11 +11,22 @@ const OrderDetails = () => {
     return <h2>Product Not Found</h2>
   }
 
+  const navigate = useNavigate()
+  const handleclick = ()=>{
+    navigate('/about/orders')
+  }
   return (
     <div>
       <h1>{product.name}</h1>
       <p>Product ID: {product.id}</p>
       <p>Price: ₹{product.price}</p>
+
+      <div>
+        <button onClick={handleclick}
+        className='bg-emerald-300 text-black rounded-md active:scale-90 p-3'>
+          Orders
+        </button>
+      </div>
     </div>
   )
 }

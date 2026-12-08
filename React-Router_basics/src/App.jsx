@@ -8,12 +8,15 @@ import Profile from './Pages/Profile'
 import Orders from './Pages/Orders'
 import Settings from './Pages/Settings'
 import OrderDetails from './Pages/OrderDetails'
+import Navigation from './Components/Navigation'
 
 const App = () => {
   return (
     <div>
       <Navbar />
 
+      <Navigation />
+      
       <Routes>
         <Route path='/' element={<Home />} />
 
