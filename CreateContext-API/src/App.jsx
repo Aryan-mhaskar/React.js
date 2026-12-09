@@ -11,7 +11,6 @@ const App = () => {
       <ThemeContext.Provider value={{theme,setTheme}}>
         <Navbar/>
       </ThemeContext.Provider>
-      
     </div>
   )
 }
