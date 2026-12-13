@@ -1,15 +1,23 @@
-
+import { useEffect, useState } from "react"
 function Profile() {
+  
+  const [data, setData] = useState([])
+  useEffect(() => {
+    fetch(`https://api.github.com/users/Aryan-mhaskar`)
+    .then(res=>res.json())
+    .then(data=>{setData(data)})
+  }, [])
+  
   return (
     <div className="bg-white p-8 rounded-xl shadow-md max-w-2xl">
 
       <h1 className="text-2xl font-bold text-gray-800 mb-6">
-        My Profile
+        My Github Profile
       </h1>
 
       <div className="flex items-center gap-5 mb-6">
         <div className="w-20 h-20 bg-violet-200 text-violet-700 rounded-full flex items-center justify-center text-3xl font-bold">
-          A
+          <img src={data.avatar_url} alt="Git img" />
         </div>
 
         <div>
@@ -39,3 +47,4 @@ function Profile() {
 }
 
 export default Profile
+
