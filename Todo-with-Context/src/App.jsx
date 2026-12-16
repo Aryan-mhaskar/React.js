@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { TodoProvider } from "./contexts"
 
 const App = () => {
@@ -20,6 +20,18 @@ const App = () => {
     setTodos((prev)=>prev.map((prevtodo)=>prevtodo.id === id ? {...prevtodo, completed:!prevtodo.completed} : prevtodo))
   }
   
+  useEffect(() => {
+    const todos = JSON.parse(localStorage.getItem("todos"))
+    if(todos && todos.length > 0){
+      setTodos(todos)
+    }
+  }, [])
+  
+  useEffect(() => {
+    localStorage.setItem("todos",JSON.stringify(todos))
+  }, [todos])
+  
+
   return (
     <TodoProvider value={{todos,addTodo,updateTodo,deleteTodo,toggleTodo}}>
 
